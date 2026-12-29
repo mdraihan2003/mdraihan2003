@@ -26,4 +26,4 @@ I'm an MSc AI/ML student passionate about building intelligent automation system
 Learning and building AI agents, intelligent workflows, and automation solutions for real-world problems.
 
 ### 🤝 Connect With Me
-- LinkedIn: [Your LinkedIn URL]
+- LinkedIn: https://www.linkedin.com/in/mohammed-raihan-ahmed-345510345/
